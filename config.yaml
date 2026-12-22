@@ -349,19 +349,21 @@ languages:
                 url: https://github.com/oscareduardolp6/random-spanish-words-api-go
                 tooltip: Repository
           - title: "Hilo - Personal Finance Tracker"
-            content: "A personal expense tracker built as a single React component/SPA,
-            with a UI in Spanish (Mexico) and MXN currency. It tracks account balances,
-            income and expenses by category, recent transactions, and installment purchases
-            (compras a meses / MSI). It's designed as a backend-free app that keeps all data
-            stored locally in the browser."
+            content: "A personal finance app, with a UI in Spanish (Mexico) and MXN currency. It tracks accounts, income, expenses, transfers, and interest-free installment purchases
+            (MSI), charts how the balance evolves, and fills in an expense from a photo of the receipt using AI.
+            It works without an account, keeping data in the browser, or syncs across devices with Google
+            sign-in and Firebase. It started as a single 4,700-line component, which I refactored into a
+            layered, feature-first architecture backed by regression tests."
             image: https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=800&q=80
             featured:
               name: Demo
-              link: https://oscareduardolp6.github.io/hilo-finanzas/
+              link: https://oscarlp6.dev/hilo-finanzas/
             badges:
               - "React"
+              - "Typescript"
+              - "Firebase"
               - "Vite"
-              - "Javascript"
+              - "PWA"
             links:
               - icon: fab fa-github
                 url: https://github.com/oscareduardolp6/hilo-finanzas
@@ -696,20 +698,22 @@ languages:
                 url: https://github.com/oscareduardolp6/random-spanish-words-api-go
                 tooltip: Repository
           - title: "Hilo - Control de gastos personal"
-            content: "Una aplicación para el control de gastos personales, construida
-            como un único componente de React (SPA), con interfaz en español de México
-            y moneda MXN. Permite llevar el saldo de cuentas, ingresos y gastos por
-            categoría, movimientos recientes y compras a meses (MSI). Está diseñada
-            como una app sin backend que guarda toda la información localmente en el
-            navegador."
+            content: "Una aplicación de finanzas personales, con interfaz en español de México y moneda
+            MXN. Lleva cuentas, ingresos, gastos, transferencias y compras a meses sin intereses (MSI),
+            grafica la evolución del saldo y llena un gasto a partir de la foto del ticket usando IA.
+            Funciona sin cuenta, con los datos en el navegador, o se sincroniza entre dispositivos al
+            entrar con Google, sobre Firebase. Empezó como un solo componente de 4,700 líneas que
+            refactoricé a una arquitectura por capas y funcionalidades, respaldada por tests de regresión."
             image: https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=800&q=80
             featured:
               name: Demo
-              link: https://oscareduardolp6.github.io/hilo-finanzas/
+              link: https://oscarlp6.dev/hilo-finanzas/
             badges:
               - "React"
+              - "Typescript"
+              - "Firebase"
               - "Vite"
-              - "Javascript"
+              - "PWA"
             links:
               - icon: fab fa-github
                 url: https://github.com/oscareduardolp6/hilo-finanzas
