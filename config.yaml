@@ -366,6 +366,25 @@ languages:
               - icon: fab fa-github
                 url: https://github.com/oscareduardolp6/hilo-finanzas
                 tooltip: Repository
+          - title: "Foundry - Web App Template"
+            content: "The template I start my web applications from. It combines a modular,
+            DDD-inspired React and TypeScript codebase whose layer boundaries are enforced by lint,
+            a backlog that lives in the repository and is validated in CI, AI agent skills that ask
+            and plan before writing code, and a pipeline that only deploys when every check passes."
+            image: /images/projects/foundry.svg
+            featured:
+              name: Demo
+              link: https://oscarlp6.dev/foundry/
+            badges:
+              - "React"
+              - "Typescript"
+              - "DDD"
+              - "CI/CD"
+              - "Claude Code"
+            links:
+              - icon: fab fa-github
+                url: https://github.com/oscareduardolp6/foundry
+                tooltip: Repository
       contact:
         enable: false
         content: Get in Touch
@@ -695,6 +714,26 @@ languages:
               - icon: fab fa-github
                 url: https://github.com/oscareduardolp6/hilo-finanzas
                 tooltip: Repository
+          - title: "Foundry - Plantilla para aplicaciones web"
+            content: "La plantilla con la que empiezo mis aplicaciones web. Combina una base de
+            React y TypeScript organizada en módulos e inspirada en DDD, con límites entre capas que el
+            linter hace cumplir; un backlog que vive en el repositorio y se valida en CI; skills para
+            agentes de IA que preguntan y planean antes de programar, y un pipeline que solo publica
+            si pasan todas las verificaciones."
+            image: /images/projects/foundry.svg
+            featured:
+              name: Demo
+              link: https://oscarlp6.dev/foundry/
+            badges:
+              - "React"
+              - "Typescript"
+              - "DDD"
+              - "CI/CD"
+              - "Claude Code"
+            links:
+              - icon: fab fa-github
+                url: https://github.com/oscareduardolp6/foundry
+                tooltip: Repositorio
 
       contact:
         title: Contacto
